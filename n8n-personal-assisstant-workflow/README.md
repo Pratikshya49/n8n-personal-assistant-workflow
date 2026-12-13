@@ -11,8 +11,7 @@ n8n-personal-assisstant-workflow/
 │   └── Personal_Assistant_Workflow.json
 │
 ├── screenshots/
-│   ├── workflow-overview.png      # (add your workflow overview screenshot)
-│   └── workflow-execution.png     # (add your workflow execution screenshot)
+│   ├── workflow-overview.png      
 │
 ├── README.md
 └── .gitignore
@@ -48,5 +47,4 @@ n8n-personal-assisstant-workflow/
 4. Send a `POST` request to the Webhook URL with a JSON body such as `{ "message": "What is on my calendar today?" }`.
 
 ## Screenshots
-
-Add `workflow-overview.png` and `workflow-execution.png` to the `screenshots/` directory to document your n8n canvas and execution runs.
+<img width="1596" height="970" alt="Screenshot 2026-12-13 at 10 15 34" src="https://github.com/user-attachments/assets/fb5f1757-f053-4f4f-a5f8-2013a3813670" />
